@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mei Giyanto — Web Developer Portfolio</title>
+<meta name="description" content="Web development portfolio by Mei Giyanto: Laravel and PHP projects with honest status — completed projects and a sandbox-verified multi-tenant e-commerce platform.">
+<meta property="og:title" content="Mei Giyanto — Web Developer Portfolio">
+<meta property="og:description" content="Laravel and PHP projects I can walk through in detail, each with its real status stated honestly.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meigiyanto.github.io/Portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2b2e'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%232dd4bf' text-anchor='middle'%3EMG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Mei Giyanto — home">
+    <span class="brand-mark" aria-hidden="true">MG</span>
+    <span class="brand-name">Mei Giyanto</span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#completed">Completed</a>
+    <a href="#sandbox">Sandbox-verified</a>
+    <a class="nav-github" href="https://github.com/meigiyanto">GitHub</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Web developer · Laravel &amp; PHP</p>
+    <h1>Mei Giyanto</h1>
+    <p class="hero-lede">
+      This page lists projects I can walk through in detail. Each project
+      states its real status honestly: finished, or verified in sandbox
+      but not yet production-ready.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#completed">View projects</a>
+      <a class="btn btn-ghost" href="https://github.com/meigiyanto">GitHub profile</a>
+    </div>
+    <ul class="hero-stats">
+      <li><strong>3</strong><span>completed projects</span></li>
+      <li><strong>1</strong><span>sandbox-verified project</span></li>
+      <li><strong>536</strong><span>automated tests across the Laravel projects</span></li>
+    </ul>
+  </section>
+
+  <section id="completed" class="section">
+    <div class="section-head">
+      <h2>Completed projects</h2>
+      <p>Finished portfolio projects with demo data and documented limits.</p>
+    </div>
+
+    <div class="card-grid">
+      <article class="card">
+        <a class="card-media" href="https://github.com/meigiyanto/php-native-employee-management">
+          <img src="assets/img/employee-dashboard.svg"
+               alt="Employee Management System dashboard">
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <h3><a href="https://github.com/meigiyanto/php-native-employee-management">Employee Management System</a></h3>
+            <span class="badge badge-done">Completed</span>
+          </div>
+          <p>
+            A web application for managing employees, departments, and job
+            positions, built with native PHP (no framework) and MariaDB,
+            structured with a simple controller/model pattern, routing,
+            middleware, and views.
+          </p>
+          <ul class="highlights">
+            <li>Dashboard with employee, department, and position statistics</li>
+            <li>Employee CRUD with search, filters, pagination, bulk delete</li>
+            <li>CSV export and CSV import with a downloadable template</li>
+            <li>Role checks (<code>admin</code>/<code>hr</code>), CSRF protection, PDO access</li>
+            <li>Responsive Bootstrap 5 UI</li>
+          </ul>
+          <ul class="chips" aria-label="Tech stack">
+            <li>PHP Native</li><li>MariaDB</li><li>PDO</li><li>JavaScript</li><li>Bootstrap 5</li>
+          </ul>
+          <a class="card-link" href="https://github.com/meigiyanto/php-native-employee-management">View repository →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="card-media" href="https://github.com/meigiyanto/stockpilot">
+          <img src="assets/img/stockpilot-dashboard.svg"
+               alt="StockPilot dashboard">
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <h3><a href="https://github.com/meigiyanto/stockpilot">StockPilot</a></h3>
+            <span class="badge badge-done">Completed</span>
+          </div>
+          <p>
+            A multi-tenant SaaS inventory management system built with
+            Laravel 13: each workspace manages its own branches,
+            warehouses, locations, product catalog, and stock, with a
+            platform-admin area for subscription plans.
+          </p>
+          <ul class="highlights">
+            <li>Tenant isolation with owner/member roles, enforced server-side</li>
+            <li>Stock ledger — stock only changes through documents, with audit trail</li>
+            <li>Free/Pro/Business plans with usage limits and Midtrans Snap checkout</li>
+            <li>Responsive UI with collapsible sidebar and mobile drawer</li>
+            <li>137 automated tests (682 assertions)</li>
+          </ul>
+          <p class="honest-note">
+            Billing is proven in the Midtrans sandbox; live webhook delivery
+            and Midtrans Production are not yet proven, and it is not yet
+            deployed as a paid production service.
+          </p>
+          <ul class="chips" aria-label="Tech stack">
+            <li>Laravel 13</li><li>PHP 8.4</li><li>Livewire 4</li><li>Tailwind CSS 3</li><li>SQLite/MySQL</li>
+          </ul>
+          <a class="card-link" href="https://github.com/meigiyanto/stockpilot">View repository →</a>
+        </div>
+      </article>
+
+      <article class="card card-wide">
+        <a class="card-media" href="https://github.com/meigiyanto/laravel-pos-inventory">
+          <img src="assets/img/pos-cashier.svg"
+               alt="POS Inventaris UMKM cashier screen">
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <h3><a href="https://github.com/meigiyanto/laravel-pos-inventory">POS Inventaris UMKM</a></h3>
+            <span class="badge badge-done">Completed</span>
+          </div>
+          <p>
+            A point-of-sale and inventory application for small Indonesian
+            retail businesses with multiple branches, built with Laravel 13:
+            fast checkout, per-branch stock that decreases automatically
+            with every sale, cashier shifts, printable receipts, and sales
+            reports.
+          </p>
+          <ul class="highlights">
+            <li>Owner/cashier roles with branch isolation, enforced server-side</li>
+            <li>POS checkout with SKU/barcode entry, discount, cash + change, manual QRIS</li>
+            <li>Locked database transactions against overselling, idempotency token</li>
+            <li>Cashier shifts with starting cash and closing variance</li>
+            <li>Stock-in, adjustments, inter-branch transfers, movement ledger</li>
+            <li>23 automated tests on real MariaDB 13, run by GitHub Actions CI</li>
+          </ul>
+          <p class="honest-note">
+            QRIS is recorded manually (not a payment gateway); receipt
+            printing is verified by PDF rendering at 58mm/80mm/A4, not yet
+            on a physical thermal printer; not yet deployed for a real shop.
+          </p>
+          <ul class="chips" aria-label="Tech stack">
+            <li>Laravel 13</li><li>PHP 8.4</li><li>Blade</li><li>Tailwind CSS 3</li><li>MariaDB 13</li>
+          </ul>
+          <a class="card-link" href="https://github.com/meigiyanto/laravel-pos-inventory">View repository →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="sandbox" class="section">
+    <div class="section-head">
+      <h2>Sandbox-verified project</h2>
+      <p>Verified end to end in sandbox — not yet production-ready, and labeled as such.</p>
+    </div>
+
+    <article class="card card-wide">
+      <a class="card-media" href="https://github.com/meigiyanto/multi-tenant-e-commerce">
+        <img src="assets/img/ecommerce-dashboard.svg"
+             alt="Multi-Tenant E-Commerce merchant dashboard">
+      </a>
+      <div class="card-body">
+        <div class="card-top">
+          <h3><a href="https://github.com/meigiyanto/multi-tenant-e-commerce">Multi-Tenant E-Commerce</a></h3>
+          <span class="badge badge-sandbox">Sandbox-verified</span>
+        </div>
+        <p>
+          A multi-tenant e-commerce platform where teams own stores, and
+          each store gets its own storefront on a subdomain or verified
+          custom domain, catalog, customers, orders, and payment/shipping
+          credentials.
+        </p>
+        <ul class="highlights">
+          <li>Hand-rolled tenancy — single database, domain-resolved stores, composite foreign keys</li>
+          <li>Driver-based payment (Midtrans) and shipping (RajaOngkir/Komerce) integrations</li>
+          <li>Per-merchant encrypted credentials with an explicit, warned platform fallback</li>
+          <li>Idempotent courier booking, AWB label PDF, webhook + polling status sync</li>
+          <li>376 automated tests (2,001 assertions)</li>
+        </ul>
+        <p class="honest-note">
+          The order → payment → shipment → delivered flow is verified in
+          sandbox. Courier booking automation and per-merchant credentials
+          are covered by tests with HTTP fakes, not yet exercised against
+          a real merchant account.
+        </p>
+        <ul class="chips" aria-label="Tech stack">
+          <li>Laravel 13</li><li>PHP 8.4</li><li>Inertia</li><li>React 19</li><li>MariaDB</li><li>Tailwind CSS</li>
+        </ul>
+        <a class="card-link" href="https://github.com/meigiyanto/multi-tenant-e-commerce">View repository →</a>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Mei Giyanto — web development portfolio</p>
+  <p>Contact: <a href="https://github.com/meigiyanto">GitHub @meigiyanto</a></p>
+</footer>
+</body>
+</html>
