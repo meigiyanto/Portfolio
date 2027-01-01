@@ -5,7 +5,7 @@ This page lists projects I can walk through in detail. Each project states
 its real status honestly: finished, or verified in sandbox but not yet
 production-ready.
 
-## Completed project
+## Completed projects
 
 ### [Employee Management System](https://github.com/meigiyanto/php-native-employee-management)
 
@@ -29,6 +29,77 @@ simple controller/model pattern, routing, middleware, and views.
 
 **Stack:** PHP Native · MariaDB · PDO · HTML5 · CSS3 · JavaScript ·
 Bootstrap 5
+
+### [StockPilot](https://github.com/meigiyanto/stockpilot)
+
+A multi-tenant SaaS inventory management system built with **Laravel 13**:
+each workspace (tenant) manages its own branches, warehouses, locations,
+product catalog, and stock, with a platform-admin area for subscription
+plans.
+
+**Status:** finished as a portfolio project, with an explicit demo seeder
+and demo accounts. Subscription billing is proven in the Midtrans sandbox
+(checkout, sandbox card payment, and webhook signature verification);
+live webhook delivery to a public URL and Midtrans Production are not yet
+proven, and it is not yet deployed as a paid production service. The
+repository README states these limits honestly.
+
+**Highlights**
+
+- **Tenant isolation with owner/member roles** — owners manage master
+  data, members, and billing; members run day-to-day operations
+  (inventory, purchase/sales orders, transfers, adjustments, reports),
+  enforced server-side.
+- **Stock ledger** — stock only changes through documents (purchase order
+  receipts, sales order fulfilment, transfers, and posted adjustments),
+  recorded per warehouse location with an audit trail.
+- **Subscription plans and billing** — Free/Pro/Business plans with usage
+  limits, expiry handling, and Midtrans Snap checkout.
+- **Responsive UI** — collapsible desktop sidebar, mobile drawer, and
+  responsive tables.
+- **137 automated tests** (682 assertions) covering tenant isolation,
+  role permissions, inventory movements, and billing behaviour.
+
+**Stack:** Laravel 13 · PHP 8.4 · Blade · Livewire 4 · Tailwind CSS 3 ·
+SQLite/MySQL
+
+### [POS Inventaris UMKM](https://github.com/meigiyanto/laravel-pos-inventory)
+
+A point-of-sale (POS) and inventory application for small Indonesian
+retail businesses (UMKM) with multiple branches, built with
+**Laravel 13**: fast checkout, per-branch stock that decreases
+automatically with every sale, cashier shifts, printable receipts, and
+sales reports.
+
+**Status:** finished as a portfolio/demo project with seeded demo data
+and demo accounts. QRIS payments are recorded manually (the customer
+pays the shop's static QR code; this is not a payment gateway and does
+not generate dynamic QR codes), receipt printing is verified by PDF
+rendering at 58mm/80mm/A4 but not yet on a physical thermal printer,
+and it is not yet deployed for a real shop. The repository README
+states these limits honestly.
+
+**Highlights**
+
+- **Owner/cashier roles with branch isolation** — the owner sees every
+  branch; a cashier is bound to one branch, enforced server-side.
+- **POS checkout** — product search and SKU/barcode entry, cart,
+  percentage discount, cash payment with change calculation, and manual
+  QRIS recording.
+- **Safe checkout** — runs in a database transaction with row locking
+  (`lockForUpdate`) so stock cannot go negative or oversell, plus an
+  idempotency token so a double click cannot create a duplicate sale.
+- **Cashier shifts** — open a shift with starting cash, checkout only
+  while a shift is open, close with a physical cash count and variance.
+- **Inventory** — stock-in from suppliers, stock adjustments with a
+  required reason, inter-branch transfers, a full stock-movement
+  ledger, and low-stock warnings.
+- **Reports** — daily dashboard per branch, best sellers, and sales
+  reports with CSV export.
+- **23 automated tests** (133 assertions) against a real MariaDB 13
+  database, run automatically by GitHub Actions CI on every push.
+
+**Stack:** Laravel 13 · PHP 8.4 · Blade · Tailwind CSS 3 · MariaDB 13
 
 ## Sandbox-verified project
 
