@@ -63,6 +63,44 @@ repository README states these limits honestly.
 **Stack:** Laravel 13 · PHP 8.4 · Blade · Livewire 4 · Tailwind CSS 3 ·
 SQLite/MySQL
 
+### [POS Inventaris UMKM](https://github.com/meigiyanto/laravel-pos-inventory)
+
+A point-of-sale (POS) and inventory application for small Indonesian
+retail businesses (UMKM) with multiple branches, built with
+**Laravel 13**: fast checkout, per-branch stock that decreases
+automatically with every sale, cashier shifts, printable receipts, and
+sales reports.
+
+**Status:** finished as a portfolio/demo project with seeded demo data
+and demo accounts. QRIS payments are recorded manually (the customer
+pays the shop's static QR code; this is not a payment gateway and does
+not generate dynamic QR codes), receipt printing is verified by PDF
+rendering at 58mm/80mm/A4 but not yet on a physical thermal printer,
+and it is not yet deployed for a real shop. The repository README
+states these limits honestly.
+
+**Highlights**
+
+- **Owner/cashier roles with branch isolation** — the owner sees every
+  branch; a cashier is bound to one branch, enforced server-side.
+- **POS checkout** — product search and SKU/barcode entry, cart,
+  percentage discount, cash payment with change calculation, and manual
+  QRIS recording.
+- **Safe checkout** — runs in a database transaction with row locking
+  (`lockForUpdate`) so stock cannot go negative or oversell, plus an
+  idempotency token so a double click cannot create a duplicate sale.
+- **Cashier shifts** — open a shift with starting cash, checkout only
+  while a shift is open, close with a physical cash count and variance.
+- **Inventory** — stock-in from suppliers, stock adjustments with a
+  required reason, inter-branch transfers, a full stock-movement
+  ledger, and low-stock warnings.
+- **Reports** — daily dashboard per branch, best sellers, and sales
+  reports with CSV export.
+- **23 automated tests** (133 assertions) against a real MariaDB 13
+  database, run automatically by GitHub Actions CI on every push.
+
+**Stack:** Laravel 13 · PHP 8.4 · Blade · Tailwind CSS 3 · MariaDB 13
+
 ## Sandbox-verified project
 
 ### [Multi-Tenant E-Commerce](https://github.com/meigiyanto/multi-tenant-e-commerce)
