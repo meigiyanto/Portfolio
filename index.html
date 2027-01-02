@@ -39,9 +39,9 @@
       <a class="btn btn-ghost" href="https://github.com/meigiyanto">GitHub profile</a>
     </div>
     <ul class="hero-stats">
-      <li><strong>3</strong><span>completed projects</span></li>
+      <li><strong>4</strong><span>completed projects</span></li>
       <li><strong>1</strong><span>sandbox-verified project</span></li>
-      <li><strong>536</strong><span>automated tests across the Laravel projects</span></li>
+      <li><strong>572</strong><span>automated tests across the Laravel projects</span></li>
     </ul>
   </section>
 
@@ -117,7 +117,7 @@
         </div>
       </article>
 
-      <article class="card card-wide">
+      <article class="card">
         <a class="card-media" href="https://github.com/meigiyanto/laravel-pos-inventory">
           <img src="assets/img/pos-cashier.svg"
                alt="POS Inventaris UMKM cashier screen">
@@ -153,6 +153,44 @@
           <a class="card-link" href="https://github.com/meigiyanto/laravel-pos-inventory">View repository →</a>
         </div>
       </article>
+
+      <article class="card">
+        <a class="card-media" href="https://github.com/meigiyanto/07-learning-management-system">
+          <img src="assets/img/lms-catalog.svg"
+               alt="LMS Mini course catalog">
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <h3><a href="https://github.com/meigiyanto/07-learning-management-system">LMS Mini</a></h3>
+            <span class="badge badge-done">Completed</span>
+          </div>
+          <p>
+            A mini learning management system for small course providers
+            and communities, built with Laravel 13: a public course
+            catalog, lessons grouped into modules, multiple-choice
+            quizzes graded on the server, student progress tracking, and
+            PDF certificates with a public verification code.
+          </p>
+          <ul class="highlights">
+            <li>Admin/instructor/student roles, enforced server-side</li>
+            <li>Instructors manage only their own courses, modules, lessons, and quizzes</li>
+            <li>Free enrollment with duplicate prevention, per-student progress percentage</li>
+            <li>Quiz answers graded server-side — correct answers never reach the HTML</li>
+            <li>Certificate PDF issued only at 100% progress with a passed quiz</li>
+            <li>21 automated tests (98 assertions) on real MariaDB 13</li>
+          </ul>
+          <p class="honest-note">
+            Courses are free (no payments yet) and lesson videos are
+            external URLs, not self-hosted streaming; finished as a
+            portfolio/demo project, not yet deployed for a real course
+            provider.
+          </p>
+          <ul class="chips" aria-label="Tech stack">
+            <li>Laravel 13</li><li>PHP 8.4</li><li>Blade</li><li>Tailwind CSS 3</li><li>MariaDB 13</li>
+          </ul>
+          <a class="card-link" href="https://github.com/meigiyanto/07-learning-management-system">View repository →</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -183,7 +221,7 @@
           <li>Driver-based payment (Midtrans) and shipping (RajaOngkir/Komerce) integrations</li>
           <li>Per-merchant encrypted credentials with an explicit, warned platform fallback</li>
           <li>Idempotent courier booking, AWB label PDF, webhook + polling status sync</li>
-          <li>376 automated tests (2,001 assertions)</li>
+          <li>391 automated tests (2,109 assertions)</li>
         </ul>
         <p class="honest-note">
           The order → payment → shipment → delivered flow is verified in
