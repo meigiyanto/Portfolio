@@ -101,6 +101,44 @@ states these limits honestly.
 
 **Stack:** Laravel 13 · PHP 8.4 · Blade · Tailwind CSS 3 · MariaDB 13
 
+### [LMS Mini](https://github.com/meigiyanto/07-learning-management-system)
+
+A mini learning management system for small course providers and
+communities, built with **Laravel 13**: a public course catalog, lessons
+grouped into modules, multiple-choice quizzes graded on the server,
+student progress tracking, and PDF certificates with a public
+verification code.
+
+**Status:** finished as a portfolio/demo project with seeded demo data
+and demo accounts. Courses are free (no payments yet), lesson videos
+are external URLs rather than self-hosted streaming, and it is not yet
+deployed for a real course provider. The repository README states
+these limits honestly.
+
+**Highlights**
+
+- **Admin/instructor/student roles** — public registration always
+  creates a student; instructor and admin areas are guarded by role
+  middleware, enforced server-side.
+- **Instructor course builder** — CRUD for their own courses
+  (draft/published), modules, lessons (text, optional video URL,
+  validated material uploads), and per-course quizzes; another
+  instructor's course cannot be viewed or edited (403, covered by
+  tests), and drafts return 404 to the public.
+- **Student learning flow** — free enrollment with duplicate
+  prevention at the database level, mark lessons complete, progress
+  percentage from completed/total lessons.
+- **Server-side quiz grading** — correct answers are never sent to
+  the HTML; attempts and scores are recorded and quizzes can be
+  retaken.
+- **Certificates** — a PDF certificate with a unique verification
+  code is issued only at 100% progress with a passed quiz (when the
+  course has one), verifiable on a public page.
+- **21 automated tests** (98 assertions) against a real MariaDB 13
+  database.
+
+**Stack:** Laravel 13 · PHP 8.4 · Blade · Tailwind CSS 3 · MariaDB 13
+
 ## Sandbox-verified project
 
 ### [Multi-Tenant E-Commerce](https://github.com/meigiyanto/multi-tenant-e-commerce)
@@ -129,7 +167,7 @@ lists the remaining gaps explicitly.
   fallback — never silent, never shown back in the UI.
 - **Idempotent courier booking**, scheduled pickup issuing the AWB, private
   label PDF, and status sync via webhook plus polling reconciliation.
-- **376 automated tests** (2,001 assertions) covering tenant isolation,
+- **391 automated tests** (2,109 assertions) covering tenant isolation,
   credential encryption, and webhook/booking idempotency.
 
 **Stack:** Laravel 13 · PHP 8.4 · Inertia · React 19 · MariaDB · Tailwind CSS
