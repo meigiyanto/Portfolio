@@ -139,6 +139,40 @@ these limits honestly.
 
 **Stack:** Laravel 13 · PHP 8.4 · Blade · Tailwind CSS 3 · MariaDB 13
 
+### [NusaUI](https://github.com/meigiyanto/nusaui)
+
+A UI framework built on **Tailwind CSS 3.4.19** with **vanilla
+JavaScript**: 34 ready-to-use components with dark mode, Indonesian
+documentation with live, copyable examples, and interactive behaviour
+driven by data attributes — no JavaScript framework required.
+
+**Status:** finished as a portfolio project. It is not yet published to
+npm or a public CDN, so for now it is used from the local `dist` files
+or built from source. The included dashboard demo stores dummy data in
+the browser's localStorage; it is not a backend. The repository README
+states these limits honestly.
+
+**Highlights**
+
+- **34 components** — layout (container, row/column, stack, cluster,
+  app shell), buttons and button groups, cards, badges, alerts, forms,
+  input groups, file upload with dropzone, navbar, sidebar, tables with
+  sorting and row selection, modal, drawer, dropdown, tabs, accordion,
+  toast, tooltip, search, and back-to-top, all with class-based dark
+  mode.
+- **Indonesian documentation** with a live example and copyable code
+  for every component, plus component search (`Ctrl+K`).
+- **Multi-page dashboard demo** — summary, products, orders, customers,
+  stock, reports with CSV export, and shop settings, with dummy data
+  persisted in localStorage and a demo-data reset.
+- **Built-in dev server** — `npm run dev` serves the documentation and
+  examples locally while watching Tailwind and JavaScript changes.
+- **23 automated tests** covering the built assets, documentation
+  sections, and dashboard pages.
+
+**Stack:** Tailwind CSS 3.4.19 · JavaScript vanilla · PostCSS ·
+Autoprefixer · HTML5
+
 ## Sandbox-verified project
 
 ### [Multi-Tenant E-Commerce](https://github.com/meigiyanto/multi-tenant-e-commerce)
